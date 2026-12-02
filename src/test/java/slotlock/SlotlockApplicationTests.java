@@ -1,0 +1,13 @@
+package slotlock;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class SlotlockApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
